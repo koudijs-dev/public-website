@@ -118,6 +118,8 @@ assert_status "/training"                         200
 assert_status "/training/"                        200
 assert_status "/about"                            200
 assert_status "/about/"                           200
+assert_status "/flexibilivrijheid"                200
+assert_status "/flexibilivrijheid/"               200
 assert_status "/this-page-does-not-exist-xyz123"  404
 
 echo "== no redirect, no :8080 leak =="
@@ -129,6 +131,7 @@ assert_no_port_leak    "/training"
 echo "== real page, not an error (decent answer) =="
 assert_body_contains "/speaking"  "<title>Speaking | koudijs.dev</title>"
 assert_body_contains "/speaking/" "<title>Speaking | koudijs.dev</title>"
+assert_body_contains "/flexibilivrijheid" "<title>Flexibilivrijheid | koudijs.dev</title>"
 
 echo
 if [ "$fail" -ne 0 ]; then
