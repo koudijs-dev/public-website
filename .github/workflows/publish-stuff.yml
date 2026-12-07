@@ -21,7 +21,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.163.3'
+          hugo-version: '0.171.1'
           extended: true
 
       - name: Build
@@ -48,7 +48,7 @@ jobs:
 
       - name: Production image tags
         id: meta
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         with:
           images: ghcr.io/${{ github.repository }}
           tags: |
