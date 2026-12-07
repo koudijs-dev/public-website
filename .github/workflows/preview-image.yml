@@ -18,11 +18,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      # Same Hugo as production (publish-stuff.yml): extended 0.163.3.
+      # Same Hugo as production (publish-stuff.yml): extended 0.171.1.
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.163.3'
+          hugo-version: '0.171.1'
           extended: true
 
       # --baseURL "/" emits root-relative links (/posts/…) that resolve on ANY
@@ -42,7 +42,7 @@ jobs:
 
       - name: Image tags
         id: meta
-        uses: docker/metadata-action@v5
+        uses: docker/metadata-action@v6
         with:
           images: ${{ env.IMAGE }}
           tags: |
