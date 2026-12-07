@@ -16,7 +16,7 @@ ConfigButler is het bedrijf dat ik opbouw. Het geeft je applicatie een getypeerd
 
 ## 🎤 [Configuration Deserves a Software Delivery Process Too](https://github.com/reverse-gitops/talks/blob/main/dist/20261105-config-deserves-better.pdf)
 
-Mijn talk op Øredev 2026 in Malmö (5 november). Configuratie is vaak een van de meest kritieke onderdelen van een systeem, maar wordt met veel minder discipline beheerd dan code. In deze talk behandel ik configuratie als een delivery-probleem: getest, verpakt, geversioneerd, gesigneerd en gecontroleerd door de omgevingen heen gepromoveerd. De link opent de slides (PDF).
+Mijn talk op Øredev 2026 in Malmö (5 november). Configuratie is vaak een van de meest kritieke onderdelen van een systeem, maar wordt met veel minder discipline beheerd dan code. In deze talk behandel ik configuratie als een delivery-probleem: getest, verpakt, geversioneerd, gesigned en gecontroleerd door de omgevingen heen gepromoveerd. De link opent de slides (PDF).
 
 ## 📅 [Plan een afspraak](https://calendar.app.google/c2jMcQgREVgbKEj18)
 
