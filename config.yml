@@ -1,5 +1,5 @@
 baseURL: https://koudijs.dev/
-languageCode: en-us
+locale: en-us
 title: koudijs.dev
 # Renders layouts/robots.txt. Without this Hugo publishes no robots.txt at all,
 # which left the edge free to answer for us.
