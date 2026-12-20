@@ -8,15 +8,15 @@ ShowBreadCrumbs: false
 ShowPostNavLinks: false
 ---
 
-Leuk dat je er bent! Hieronder vind je in één klik waar je verder kunt.
+Leuk dat je er bent! Connect vooral op LinkedIn als je wilt weten hoe dit verder gaat (ik post niet vaak).
 
 ## 👉 [configbutler.ai](https://configbutler.ai)
 
-ConfigButler is het bedrijf dat ik opbouw. Het geeft je applicatie een getypeerde configuratie-API, zonder dat je zelf een configuratiebackend hoeft te bouwen en te beheren. Met schema's, realtime updates en een vastlegging in Git die van jou blijft.
+ConfigButler is het bedrijf dat ik aan het bouwen ben. Wil je iets doen met configuratie, API's of ben je zelf al bezig met GitOps? Ik draai een gesloten bèta, en ik voeg je dolgraag toe!
 
 ## 🎤 [Configuration Deserves a Software Delivery Process Too](https://github.com/reverse-gitops/talks/blob/main/dist/20261105-config-deserves-better.pdf)
 
-Mijn talk op Øredev 2026 in Malmö (5 november). Configuratie is vaak een van de meest kritieke onderdelen van een systeem, maar wordt met veel minder discipline beheerd dan code. In deze talk behandel ik configuratie als een delivery-probleem: getest, verpakt, geversioneerd, gesigned en gecontroleerd door de omgevingen heen gepromoveerd. De link opent de slides (PDF).
+Mijn talk op Øredev 2026 in Malmö (5 november).
 
 ## 📅 [Plan een afspraak](https://calendar.app.google/c2jMcQgREVgbKEj18)
 
